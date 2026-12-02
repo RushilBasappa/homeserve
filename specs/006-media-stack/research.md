@@ -69,7 +69,7 @@ surfaces (spec FR-007).
 
 **Rationale**: Maintainerr is the only mature cleanup tool spanning Plex/Jellyfin/Emby and it
 cascades to disk + arr + download client + Seerr
-([Maintainerr README](https://github.com/jorenn92/Maintainerr)). It supports **manual**
+([Maintainerr README](https://github.com/Maintainerr/Maintainerr)). It supports **manual**
 collections and per-item add/exclude, which is exactly the operator's manual-only posture (no
 age/watch/disk rules configured). Maintainerr does **not** support two media servers in one
 instance ([docs](https://docs.maintainerr.info/configuration/)), but it doesn't need to here:
